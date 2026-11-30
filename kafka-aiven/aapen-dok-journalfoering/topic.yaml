@@ -114,4 +114,10 @@ spec:
     - team: tsm
       application: tsm-papirmottak
       access: read
+    - team: forsikringer
+      application: forsikringer-melding-mottak
+      access: read
+    - team: forsikringer
+      application: forsikringer-saksbehandling-backend
+      access: read
       
