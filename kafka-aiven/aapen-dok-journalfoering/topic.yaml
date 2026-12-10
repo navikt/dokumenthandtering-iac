@@ -30,6 +30,9 @@ spec:
     - team: teamfamilie
       application: familie-baks-mottak
       access: read
+    - team: grunn-og-hjelp
+      application: grunn-og-hjelp-mottak
+      access: read
     - team: isa
       application: jfr-infotrygd-q2
       access: read
